@@ -17,20 +17,27 @@ Innan projektets start så ska jag uppdatera alla utvecklingsmiljöer och spelmo
 Jag har även tänkt snabbt göra något litet i unity motorn igen då det nu var ett år sedan jag använt det senast. Det bör dock inte ta så lång tid att sätta sig in och komma ihåg det jag lärde mig förra året. Behöver kolla upp hur man gör lätt fysik också för att kunna simulera pilar, granater etc lättare sedan. Det gjorde jag inte förra året då jag hade en rymdshooter och i rymden finns det inte en sådan gravitation som jag ska använda i detta spelet.
 
 ##Baskrav/Egenskaper/Features
-Baskrav
-Ett flertal banor att spela på.
-Ett flertal vapen att använda.
-Online multiplayer.
-Lättstyrt med mus och tangentbord
-Lättförstådda menyer och förklaring av hur man spelar.
-Om tid finns
-Serverbrowser där man ska kunna skapa spel och välja spel.
+_Baskrav_
+
+* Ett flertal banor att spela på.
+* Ett flertal vapen att använda.
+* Online multiplayer.
+* Lättstyrt med mus och tangentbord
+* Lättförstådda menyer och förklaring av hur man spelar.
+
+_Om tid finns_
+
+* Serverbrowser där man ska kunna skapa spel och välja spel.
 
 ##Teknik
-Spelmotor: Unity 5.
-Språk: C#
-IDE: Visual Studio, MonoDevelop eller Brackets
-Grafik: Illustrator, Gimp, Photoshop.
+
+**Spelmotor**: Unity 5.
+
+**Språk**: C#
+
+**IDE**: Visual Studio, MonoDevelop eller Brackets
+
+**Grafik**: Illustrator, Gimp, Photoshop.
 
 ##Utvecklingsprocess och dokumentation
 De första veckorna har jag tänkt mig sätta mig ner och göra lite prototyper i form av paper prototypes, vanliga prototyper i unity och även dokumentera allt detta. Jag ska även kolla upp dokumentation och kanske lite guider på hur man kan skapa ett flerspelarläge över internet.
