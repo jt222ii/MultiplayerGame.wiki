@@ -1,0 +1,20 @@
+**Unity 5.x (Specifikt 5.3.3f1 för tillfället)**
+Spelmotorn jag kommer använda mig av är Unity5. Det är en gratis spelmotor som även är väldigt rolig att jobba i. Stödjer både c# och javascript.
+
+**C#**
+
+Trots att unity stödjer både javascript och c# så tänker jag göra spelet i c# då jag gillar ett mer strikt språk när det gäller spelprogrammering. Jag känner mig bekväm med båda språken men jag känner att jag kommer att nå bäst resultat med C#.
+
+**IDE**
+
+Visual Studio - Följer med Unity5 och är ett ide som jag är väldigt van vid. Krånglar det av någon anledning så kommer jag byta till brackets eller monodevelop.
+
+**Grafik**
+
+Grafiken kommer skapas med illustrator, photoshop eller gimp. 
+
+Till en början kommer jag använda mig utav grafik från http://kenney.nl/ som är en sida där kenney skapar många gratis texturer och mycket grafik.
+
+**Tutorials**
+
+Jag kommer kolla på unitys egna tutorials och tutorials på youtube för att lära mig om hur man skapar en multiplayerfunktion. Eventuellt kommer jag ta hjälp från tutorials för att göra andra funktioner också.
