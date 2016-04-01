@@ -1,3 +1,5 @@
+Denna iterationen har jag tänkt komma igång med själva spelet och dokumentationen kring det
+
 |Uppgift|skattad tid|verklig tid|
 |---|---|---|
 |Påbörja dokumentation på wikin|-|6h|
