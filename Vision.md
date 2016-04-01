@@ -47,3 +47,6 @@ Under hela projektets gång ska jag jobba i iterationer då jag från tidigare p
 Andra saker som ska skrivas är en risklista, en kravspecifikation samt tidsrapporter på hur länge jag arbetat med de olika punkterna. 
 
 Annars har jag och ett par andra som också ska skapa spel tänkt oss ha möten varje vecka med varandra där vi pratar om hur det har gått och vad vi har problem med. Detta för att det är något vi är vana vid och tycker är väldigt bra. Om man då har problem med något speciellt så kan de andra då knuffa varandra i rätt riktning.
+
+##Tidsuppfattning
+Kursen är på 15 poäng men är uppdelad i två delar så att varje del blir på 7.5 poäng. Därför ska jag lägga ungefär 180 timamr på detta projekt och 180 timmar på det teoretiska.
