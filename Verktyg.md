@@ -13,7 +13,7 @@ Visual Studio - Följer med Unity5 och är ett ide som jag är väldigt van vid.
 
 Grafiken kommer skapas med illustrator, photoshop eller gimp. 
 
-Till en början kommer jag använda mig utav grafik från http://kenney.nl/ som är en sida där kenney skapar många gratis texturer och mycket grafik.
+Till en början kommer jag använda mig utav grafik från http://kenney.nl/ som är en sida där den begåvade Kenney Land är snäll nog att lägga upp många av sina skapelser gratis för användning under cc0.
 
 **Tutorials**
 
