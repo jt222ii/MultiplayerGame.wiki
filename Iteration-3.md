@@ -5,7 +5,7 @@
 |Total tid|||
 
 Logg:
-Inte jobbat på ett tag då jag har lagt mycket energi på det teoretiska arbetet som jag har lite svårt med för tillfället. Blir tyvärr inte mycket gjort denna veckan i det praktiska arbetet. 
+Inte jobbat på ett tag då jag har lagt mycket energi på det teoretiska arbetet som jag har lite svårt med för tillfället. Har även behövt leta massa kurser att söka till nästa år vilket visade sig vara svårare än vad jag trott. Blir tyvärr inte mycket gjort denna veckan i det praktiska arbetet. 
 
 **2016-04-16**
 
