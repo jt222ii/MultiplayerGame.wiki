@@ -1,8 +1,9 @@
 
 |Uppgift|skattad tid|verklig tid|
 |---|---|---|
-||||
-|Total tid|||
+|Fortsatt basic movement och ett första vapen|4h|3h|
+|Tillagt efteråt: Organisera bättre och försök bli av med metadatafiler|1h|3h|
+|Total tid|4|6h|
 
 Logg:
 
