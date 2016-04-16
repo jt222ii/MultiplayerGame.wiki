@@ -1,7 +1,8 @@
 
 |Uppgift|skattad tid|verklig tid|
 |---|---|---|
-||||
+|Prefab för nästa pickup|5h||
+|Byta vapen|1h||
 |Total tid|||
 
 Logg:
