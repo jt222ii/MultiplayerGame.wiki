@@ -25,3 +25,5 @@ Logg:
 
 * 2h - påbörjat lätt implementationen av multiplayer. Just nu kan man vara i ett rum för sig själv. Har inte kunnat testa om någon kan gå med. 
 
+* 2h - man kan nu gå med i spel och en ny karaktär läggs till på hostens spel. Det är då två karaktärer per klient. Dock buggar det rörelser registreras inte på andra klienten samt båda karaktärerna styrs av båda klienterna lokalt. Det är som att det är singleplayer. Men en ny karaktär läggs till när man connectar vilket innebär att det är på rätt väg!
+
