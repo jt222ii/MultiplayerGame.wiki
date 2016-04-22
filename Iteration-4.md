@@ -27,3 +27,6 @@ Logg:
 
 * 2h - man kan nu gå med i spel och en ny karaktär läggs till på hostens spel. Det är då två karaktärer per klient. Dock buggar det rörelser registreras inte på andra klienten samt båda karaktärerna styrs av båda klienterna lokalt. Det är som att det är singleplayer. Men en ny karaktär läggs till när man connectar vilket innebär att det är på rätt väg!
 
+**2016-04-22**
+
+* 5h - Har nu fixat så att karaktärerna är syncade och rör sig på varandras skärm. Har också efter mycket knep lyckats göra så att de kan byta vapen och skjuta. Hela spelet laggar just nu något fruktansvärt för den som inte är värd. Det måste fixas
