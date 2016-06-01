@@ -1,0 +1,5 @@
+Denna vecka ska det göras så att man kan fortsätta spela efter att en av spelarna har dött utan att man ska behöva skapa om spelet. En till bana ska läggas till. Egna menyer ska skapas. Teknisk dokumentation och tester ska läggas till.
+
+**2016-05-01**
+
+* Mycket arbete med att matchen ska starta om när någon dött. Blev nu en timer som räknar ner för att sedan resetta spelarna till sina spawn points. Partiklar som visar när en spelare är död. 
