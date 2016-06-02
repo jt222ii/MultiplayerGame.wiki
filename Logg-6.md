@@ -5,3 +5,5 @@ Denna vecka ska det göras så att man kan fortsätta spela efter att en av spel
 * Mycket arbete med att matchen ska starta om när någon dött. Blev nu en timer som räknar ner för att sedan resetta spelarna till sina spawn points. Partiklar som visar när en spelare är död. 
 
 * Fixat egna menyer istället för standard. Försökte göra en egen NetworkManager men fick inte alla funktioner att fungera så gjorde istället en nytt ui mot det som finns. Hittat en bugg med att det endast syns för båda att någon har vunnit om det är hosten som vinner. Inte om klienten vinner.
+
+* Vidare undersökning visar att det syns inte på den som förlorat inte bara bugg för klienten. Verkar därmed inte som att det synkar över nätet. 
