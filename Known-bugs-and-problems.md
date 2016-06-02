@@ -3,3 +3,5 @@
 * There is a bit of lag between host and client. Need to do some optimizations
 
 * On rare occasions the client can be disconnected without warning.
+
+* When a player wins. It does not always sync to the clients. This will likely be fixed by editing the lose- and timer function.
