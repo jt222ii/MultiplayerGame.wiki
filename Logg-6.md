@@ -11,3 +11,7 @@ Denna vecka ska det göras så att man kan fortsätta spela efter att en av spel
 * Vidare undersökning visar att det syns inte på den som förlorat inte bara bugg för klienten. Verkar därmed inte som att det synkar över nätet. 
 
 * När någon dör så är det nu syncat korrekt. 
+
+**2016-06-03**
+
+* En ny karta. Att göra en level select var svårare än vad jag trodde. Det fungerade bra när det kördes i editorn men menyn för levels följde inte med när man byggde spelet till en exe-fil. Fick kolla igenom build-loggen för att lista ut vad som kunde vara fel. Verkar som att ha olika scener i en array inte gillades så fick lösa det genom att för tillfället ha ett strängberoende och ha en array med scenernas namn. 
