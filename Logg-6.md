@@ -19,3 +19,5 @@ Denna vecka ska det göras så att man kan fortsätta spela efter att en av spel
 * Motståndaren är nu röd så att det är lättare att skilja dem åt.
 
 * bakgrund och titel i huvudmenyn
+
+* bytte från infinite jumps till endast double jump. Satte även en större kraft i hoppen
