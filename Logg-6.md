@@ -17,3 +17,5 @@ Denna vecka ska det göras så att man kan fortsätta spela efter att en av spel
 * En ny karta. Att göra en level select var svårare än vad jag trodde. Det fungerade bra när det kördes i editorn men menyn för levels följde inte med när man byggde spelet till en exe-fil. Fick kolla igenom build-loggen för att lista ut vad som kunde vara fel. Verkar som att ha olika scener i en array inte gillades så fick lösa det genom att för tillfället ha ett strängberoende och ha en array med scenernas namn. 
 
 * Motståndaren är nu röd så att det är lättare att skilja dem åt.
+
+* bakgrund och titel i huvudmenyn
