@@ -22,4 +22,4 @@ Om tid finns
 
 Testbara krav är följande: 3, 4, 5, 6, 7
 
-Testrapport kan finns på: [Tester](https://github.com/jt222ii/MultiplayerGame/wiki/Tester)
+Testrapporter kan ses på: [Tester](https://github.com/jt222ii/MultiplayerGame/wiki/Tester)
