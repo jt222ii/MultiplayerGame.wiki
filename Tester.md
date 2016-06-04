@@ -36,11 +36,11 @@ Kraven finns på [Baskrav](https://github.com/jt222ii/MultiplayerGame/wiki/Baskr
 |3.4|3|Reset|Efter en spelares död så ska båda spelarna efter en timer återgå till en spawnpoint var|Spelarna resettas till respektive spawn positioner|fungerar|2016-06-04|
 |3.5|3|Animationer|Spelarobjektens animationer ska synas|Animationerna fungerar men funktionen som ska flippa texturen åt det håll de springer syns bara för den lokala spelaren. Det synkas inte över klienter.|fungerar till viss del|2016-06-04|
 |3.6|3|Olika kartor|Den karta som hosten valt genom att klicka på "StoneFort" eller "GrassMap" ska vara den bana som startas när ett game hostas|Rätt karta spelas|fungerar|2016-06-04|
-|3.7|6|Serverbrowser|om en spelare har tryckt på "Enable matchmaker" och skapat ett spel ska en annan spelare kunna ser matchen och gå med i matchen för att spela|Tillgängliga matcher syns och går att gå med i för att spela|fungerar|2016-06-04|
+|3.7|7|Serverbrowser|om en spelare har tryckt på "Enable matchmaker" och skapat ett spel ska en annan spelare kunna ser matchen och gå med i matchen för att spela|Tillgängliga matcher syns och går att gå med i för att spela|fungerar|2016-06-04|
 
 ##4. Logik
 |ID|Krav|Namn|Förväntat resultat|Verkligt resultat|Status|Datum|
 |---|---|---|---|---|---|---|
-|4.1|7|Spelare ska kunna dö|En spelare ska dö om en fiendes projektil träffar dem|spelaren dör|fungerar|2016-06-04|
-|4.2|7|Meddelande|Meddelande ska kommer upp på skärmen som säger att någon har vunnit/förlorat|Meddelandet kommer upp som det ska|fungerar|2016-06-04|
+|4.1|6|Spelare ska kunna dö|En spelare ska dö om en fiendes projektil träffar dem|spelaren dör|fungerar|2016-06-04|
+|4.2|6|Meddelande|Meddelande ska kommer upp på skärmen som säger att någon har vunnit/förlorat|Meddelandet kommer upp som det ska|fungerar|2016-06-04|
 
