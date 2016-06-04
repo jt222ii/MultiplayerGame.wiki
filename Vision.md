@@ -1,5 +1,5 @@
 ##Bakgrund och problembeskrivning
-Sedan ett och ett halv år tillbaka så har jag alltid velat testa på att göra ett online-spel. Jag har gjort spel tidigare och tyckt det varit roligt. Men jag har tyckt att något fattas. Nämligen förmågan att kunna spela med andra. Därför skulle jag vilja sätta mig ner och lära mig lite nätkod för så att det spelet jag tänkt göra går att spela mot en annan spelare över nätet.
+Sedan ett och ett halv år tillbaka så har jag alltid velat testa på att göra ett online-spel. Jag har gjort spel tidigare och tyckt det varit roligt. Men jag har tyckt att något fattas. Nämligen förmågan att kunna spela med andra. Därför skulle jag vilja sätta mig ner och lära mig lite hur man tar sig till för att skapa multiplayerspel eftersom att det spelet jag tänkt göra går att spela mot en annan spelare över nätet.
 
 Spelet jag tänkt göra ska vara ett 2d-action spel där två spelare spelar mot varandra i en arena där det finns olika vapen att plocka upp och använda för att ta död på varandra.
 
