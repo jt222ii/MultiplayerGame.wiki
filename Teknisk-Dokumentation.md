@@ -1,8 +1,12 @@
-Alla klasser som jag har skrivit är skrivet i C#. Inga andra installationer förutom unity ska krävas för att för att fortsätta arbeta på projektet. För att sköta multiplayer och networking så har jag använt mig utav Unitys egna [Unet](http://docs.unity3d.com/Manual/UNet.html) 
+
 
 För att skapa kartor har jag använt mig utav: [Tiled](http://www.mapeditor.org/) och [Tiled2Unity](http://www.seanba.com/tiled2unity) för att snabbt och enkelt kunna skapa kartor med kollision.
 
 Versionshantering har skett med git och github.
+
+Testning har skett helt och hållet manuellt under hela projektets gång. 
+
+Alla klasser som jag har skrivit är skrivet i C#. Inga andra installationer förutom unity ska krävas för att för att fortsätta arbeta på projektet. För att sköta multiplayer och networking så har jag använt mig utav Unitys egna [Unet](http://docs.unity3d.com/Manual/UNet.html). Eftersom jag har använt mig av Unet så kan det behövas att de som vill vidareutveckla spelet behöver registrera projektet på sitt unitykonto på https://unity3d.com/services/multiplayer detta kan även göras när man väl har projektet uppe i unity genom att klicka på services och välja Multiplayer. 
 
 Spelet är uppbyggt så att det finns en scen som används offline (Main) och resterande är olika onlinescener för olika banor i spelet. 
 
