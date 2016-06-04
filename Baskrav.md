@@ -19,3 +19,7 @@ Om tid finns
 |5|Lättförstådda menyer och förklaring av hur man spelar|Klar|Lättförstådda enligt mig och två av de jag testat dem på|
 |6|Serverbrowser där man ska kunna skapa spel och välja spel|Klar|En lista över befintliga spel syns|
 |7|Spellogik. Spelare ska kunna "dö" och vinna|Klar|spelare kan dö och en timer kommer upp om en spelare dör vilket meddelar om någon har förlorat|
+
+Testbara krav är följande: 3, 4, 5, 6, 7
+
+Testrapport kan finns på: [Tester](https://github.com/jt222ii/MultiplayerGame/wiki/Tester)
