@@ -1,15 +1,15 @@
-Alla klasser som jag har skrivit är skrivet i C#. Inga andra installationer förutom unity ska krävas för att för att fortsätta arbeta på projektet.
+Alla klasser som jag har skrivit är skrivet i C#. Inga andra installationer förutom unity ska krävas för att för att fortsätta arbeta på projektet. För att sköta multiplayer och networking så har jag använt mig utav Unitys egna [Unet](http://docs.unity3d.com/Manual/UNet.html) 
 
 För att skapa kartor har jag använt mig utav: [Tiled](http://www.mapeditor.org/) och [Tiled2Unity](http://www.seanba.com/tiled2unity) för att snabbt och enkelt kunna skapa kartor med kollision.
 
 Versionshantering har skett med git och github.
 
-Spelet är uppbyggt så att det finns än scen som används offline (Main) och resterande är olika scener för olika banor i spelet. 
+Spelet är uppbyggt så att det finns en scen som används offline (Main) och resterande är olika onlinescener för olika banor i spelet. 
 
 ###Main
 Spelet har en offline scene vid namn "Main". Här sköts alla menyer och även anslutningen och hostning av/till spelrum. Signifikanta scriptfiler som används i main är:
 
-**NetworkManagerHud_Custom.cs** - Här skapas alla knappar och calls till och för menyerna och anslutning till server, server browser etc. Detta är det största med main-scenen. 
+**NetworkManagerHud_Custom.cs** - Här skapas alla knappar som gör anrop till och för menyerna och anslutning till server och server browser. Detta är det största med main-scenen. 
 
 **InfoBox.cs** - sköter menyn för "Controls" - informationsrutan om hur man spelar. Det enda koden gör är en funktion för att gömma och en för att visa inforutan.
 
