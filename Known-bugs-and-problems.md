@@ -4,6 +4,6 @@
 
 * On rare occasions the client can be disconnected without warning. The cause is unknown. Probably some kind of desynchronization
 
-* <strike>Client weapon seem to rotate towards the host as well</strike> fixades med en islocalplayer
+* <strike>Client weapon seem to rotate towards the host as well</strike> fixed with islocalplayer
 
 * <strike>When a player wins. It does not always sync to the clients. This will likely be fixed by editing the lose- and timer function.</strike> this seems to be fixed. Fixed with Command and RPC functions
