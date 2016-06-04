@@ -2,7 +2,7 @@ Välkommen!
 
 [Vision](https://github.com/jt222ii/MultiplayerGame/wiki/Vision)
 
-[Kravspecifikation](https://github.com/jt222ii/MultiplayerGame/wiki/Kravspecifikation)
+[Kravspecifikation](https://github.com/jt222ii/MultiplayerGame/wiki/Baskrav)
 
 [Verktyg](https://github.com/jt222ii/MultiplayerGame/wiki/Verktyg)
 
