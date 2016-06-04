@@ -21,3 +21,7 @@ Denna vecka ska det göras så att man kan fortsätta spela efter att en av spel
 * bakgrund och titel i huvudmenyn
 
 * bytte från infinite jumps till endast double jump. Satte även en större kraft i hoppen
+
+**2016-06-04**
+
+* Fixat diverse mindre buggar med rotationer. Påbörjat teknisk dokumentation och skrivit testrapporter.
