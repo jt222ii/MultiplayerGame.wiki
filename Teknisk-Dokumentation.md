@@ -1,4 +1,12 @@
-###För scenen Main
+Alla klasser som jag har skrivit är skrivet i C#. Inga andra installationer förutom unity ska krävas för att för att fortsätta arbeta på projektet.
+
+För att skapa kartor har jag använt mig utav: [Tiled](http://www.mapeditor.org/) och [Tiled2Unity](http://www.seanba.com/tiled2unity) för att snabbt och enkelt kunna skapa kartor med kollision.
+
+Versionshantering har skett med git och github.
+
+Spelet är uppbyggt så att det finns än scen som används offline (Main) och resterande är olika scener för olika banor i spelet. 
+
+###Main
 Spelet har en offline scene vid namn "Main". Här sköts alla menyer och även anslutningen och hostning av/till spelrum. Signifikanta scriptfiler som används i main är:
 
 **NetworkManagerHud_Custom.cs** - Här skapas alla knappar och calls till och för menyerna och anslutning till server, server browser etc. Detta är det största med main-scenen. 
@@ -8,7 +16,7 @@ Spelet har en offline scene vid namn "Main". Här sköts alla menyer och även a
 
 ***
 
-###För resterande
+###Online scener
 
 Spelets andra scener är de olika kartorna som kan spelas. Dessa är uppbyggda på samma sätt bara att det är olika kartor. De viktiga scriptfilerna som används här är:
 
