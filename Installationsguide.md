@@ -1,6 +1,6 @@
 ##Fortsatt arbete
 * klona repositoriet
-* öppna unity
+* öppna unity (5.3.3f1 har använts i projektet. Olika versioner kan skilja i kodstruktur och funktioner)
 * tryck "open"
 * välj mappen "MultiplayerGame"
 * Unity bör nu ladda in allt som behövs för att kunna fortsätta på arbetet.
