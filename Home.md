@@ -6,6 +6,14 @@ Välkommen!
 
 [Verktyg](https://github.com/jt222ii/MultiplayerGame/wiki/Verktyg)
 
+[Kända buggar och problem(engelska)](https://github.com/jt222ii/MultiplayerGame/wiki/Known-bugs-and-problems)
+
+[Installationsguide](https://github.com/jt222ii/MultiplayerGame/wiki/Installationsguide)
+
+[Teknisk dokumentation](https://github.com/jt222ii/MultiplayerGame/wiki/Teknisk-Dokumentation)
+
+[Tester](https://github.com/jt222ii/MultiplayerGame/wiki/Tester)
+
 Loggar:
 
 [Logg 0](https://github.com/jt222ii/MultiplayerGame/wiki/Logg-0)
