@@ -1,7 +1,7 @@
 ##Bakgrund och problembeskrivning
-Sedan ett och ett halv år tillbaka så har jag alltid velat testa på att göra ett online-spel. Jag har gjort spel tidigare och tyckt det varit roligt. Men jag har tyckt att något fattas. Nämligen förmågan att kunna spela med andra. Därför skulle jag vilja sätta mig ner och lära mig lite hur man tar sig till för att skapa multiplayerspel eftersom att det spelet jag tänkt göra går att spela mot en annan spelare över nätet.
+Sedan ett och ett halv år tillbaka så har jag alltid velat testa på att göra ett online-spel. Jag har gjort spel tidigare och tyckt det varit roligt. Men jag har tyckt att något fattas. Nämligen förmågan att kunna spela med andra. Därför skulle jag vilja sätta mig ner och lära mig lite hur man tar sig an för att skapa multiplayerspel eftersom att det spelet jag tänkt göra ska gå att spela mot en annan spelare över nätet.
 
-Spelet jag tänkt göra ska vara ett 2d-action spel där två spelare spelar mot varandra i en arena där det finns olika vapen att plocka upp och använda för att ta död på varandra.
+Spelet jag tänkt göra ska vara ett 2d-action spel där två spelare spelar mot varandra i en arena där det finns olika vapen att använda sig utav för att ta död på varandra.
 
 Eftersom jag aldrig ens kollat på hur man gör för att i realtid kunna spela mot en spelare som sitter någon annanstans så passar detta typ av spel bra där man snabbt kan få upp en grund i spelet som jag sedan kan testa mot när jag gör det multiplayer. När multiplayerdelen sedan fungerar kan jag då fortsätta och bygga vidare på spelet för att få det till ett riktigt roligt spel man kan köra mot en vän.
 
@@ -40,10 +40,9 @@ _Om tid finns_
 **Grafik**: Illustrator, Gimp, Photoshop.
 
 ##Utvecklingsprocess och dokumentation
-De första veckorna har jag tänkt mig sätta mig ner och göra lite prototyper i form av paper prototypes, vanliga prototyper i unity och även dokumentera allt detta. Jag ska även kolla upp dokumentation och kanske lite guider på hur man kan skapa ett flerspelarläge över internet.
+De första veckorna har jag tänkt mig sätta mig ner och göra lite prototyper i form av paper prototypes, vanliga prototyper i unity. Jag ska även kolla upp dokumentation och kanske lite guider på hur man kan skapa ett flerspelarläge över internet.
 
 Under hela projektets gång ska jag jobba i iterationer då jag från tidigare projekt och kurser har vant mig vid att göra det.
-
 
 Annars har jag och ett par andra som också ska skapa spel tänkt oss ha möten varje vecka med varandra där vi pratar om hur det har gått och vad vi har problem med. Detta för att det är något vi är vana vid och tycker är väldigt bra. Om man då har problem med något speciellt så kan de andra då knuffa varandra i rätt riktning.
 
