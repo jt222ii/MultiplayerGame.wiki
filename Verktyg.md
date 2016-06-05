@@ -11,10 +11,12 @@ Visual Studio - Följer med Unity5 och är ett ide som jag är väldigt van vid.
 
 **Grafik**
 
-Grafiken kommer skapas med illustrator, photoshop eller gimp. 
-
-Till en början kommer jag använda mig utav grafik från http://kenney.nl/ som är en sida där den begåvade Kenney Land är snäll nog att lägga upp många av sina skapelser gratis för användning under cc0.
+Jag kommer använda mig utav grafik från http://kenney.nl/ som är en sida där den begåvade Kenney Land är snäll nog att lägga upp många av sina skapelser gratis för användning under cc0.
 
 **Tutorials**
 
 Jag kommer kolla på unitys egna tutorials och tutorials på youtube för att lära mig om hur man skapar en multiplayerfunktion. Eventuellt kommer jag ta hjälp från tutorials för att göra andra funktioner också.
+
+**Annat** 
+
+För att enkelt kunna skapa kartor har jag valt att använda mig utav [Tiled](http://www.mapeditor.org/) och [Tiled2Unity](http://www.seanba.com/tiled2unity)
