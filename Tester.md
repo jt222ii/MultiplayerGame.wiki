@@ -1,4 +1,4 @@
-Tester har skett vid varje build och hela tiden under utvecklingen av spelet. Däremot har dokumentationen av dessa tester inte hänt vilket är negativt. Följande är en slutgiltig testfas där allt ska testas. Allt kommer testas manuellt av mig då jag inte känner att jag har tid att lära mig och implementera enhets- och integrationstester för Unity-spel. Jag kommer också ta hjälp av en vän för att testa delar av multiplayern.
+Tester har skett vid varje build och hela tiden under utvecklingen av spelet. Däremot har dokumentationen av dessa tester inte hänt vilket är negativt. Följande är från en slutgiltig testfas där allt ska testas. Allt har testats manuellt av mig då jag inte känner att jag har tid att lära mig och implementera enhets- och integrationstester för Unity-spel. Jag kommer också ta hjälp av en vän för att testa delar av multiplayern.
 
 Problem och buggar som är kända finns under: [Known bugs and problems](https://github.com/jt222ii/MultiplayerGame/wiki/Known-bugs-and-problems)
 
