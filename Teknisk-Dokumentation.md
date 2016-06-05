@@ -10,6 +10,8 @@ Eftersom jag har använt mig av Unet så kan det behövas att de som vill vidare
 
 Spelet är uppbyggt så att det finns en scen som används offline (Main) och resterande är olika onlinescener för olika banor i spelet. 
 
+Scripten ligger under script foldern: https://github.com/jt222ii/MultiplayerGame/tree/master/MultiplayerGame/Assets/Scripts 
+
 ###Main
 Spelet har en offline scene vid namn "Main". Här sköts alla menyer och även anslutningen och hostning av/till spelrum. Signifikanta scriptfiler som används i main är:
 
